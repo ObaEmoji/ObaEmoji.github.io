@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "io.github.obaemoji.twa",
+    "sha256_cert_fingerprints": ["57:BF:3B:BC:96:99:6D:42:9A:F0:4F:E6:E0:28:39:3F:39:6C:5B:C3:CA:39:D7:7A:B7:2B:8E:93:F6:AE:D8:A0"]
+  }
+}]
